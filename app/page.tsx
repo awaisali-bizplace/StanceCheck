@@ -240,7 +240,14 @@ export default function Home() {
           </section>
         )}
 
-        <footer>StanceCheck helps you think clearly — not just feel right.</footer>
+        <footer>
+          <div className="team-line" />
+          <p className="team">
+            Built by <span>Awais Ali</span>, <span>Ali Tanveer</span> &amp;{" "}
+            <span>Yasir Hafeez</span>
+          </p>
+          <p>StanceCheck helps you think clearly — not just feel right.</p>
+        </footer>
       </main>
     </div>
   );
