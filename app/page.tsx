@@ -92,22 +92,6 @@ export default function Home() {
 
   return (
     <div className="page">
-      <header className="topbar">
-        <div className="brand">
-          <span className="logo">S</span>
-          <span>StanceCheck</span>
-          <span className="beta">BETA</span>
-        </div>
-        <nav>
-          <a className="active" href="#debate">Debate</a>
-          <a href="#results">How it works</a>
-          <a href="#examples">Examples</a>
-        </nav>
-        <button className="new-debate" type="button" onClick={reset}>
-          + New Debate
-        </button>
-      </header>
-
       <main id="debate">
         <div className="badge">✦ AI-POWERED CRITICAL THINKING</div>
         <h1>
