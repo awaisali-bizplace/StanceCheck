@@ -11,13 +11,6 @@ type DebateResult = {
   error?: string;
 };
 
-const examples = [
-  "Should remote work be the default?",
-  "Is social media doing more harm than good?",
-  "Should university be free?",
-  "Will AI take creative jobs?",
-];
-
 function Icon({ type }: { type: "swords" | "shield" | "bolt" | "scales" | "pen" }) {
   if (type === "shield") {
     return (
@@ -117,14 +110,13 @@ export default function Home() {
             <label htmlFor="opinion">
               <Icon type="pen" /> Write your opinion, idea, or decision
             </label>
-            <span className="hint">Be specific. We will challenge it.</span>
           </div>
 
           <textarea
             id="opinion"
             value={input}
             maxLength={500}
-            placeholder="I think AI will replace all developers. Am I right?"
+            placeholder="Ask StanceCheck"
             onChange={(event) => setInput(event.target.value)}
             onKeyDown={(event) => {
               if (event.key === "Enter" && (event.ctrlKey || event.metaKey)) {
@@ -153,14 +145,6 @@ export default function Home() {
 
           {result?.error && <div className="error">{result.error}</div>}
         </section>
-
-        <div className="examples" id="examples">
-          {examples.map((example) => (
-            <button key={example} type="button" onClick={() => setInput(example)}>
-              {example}
-            </button>
-          ))}
-        </div>
 
         {(loading || result?.message || result?.challenger) && (
           <section className="debate" id="results">
