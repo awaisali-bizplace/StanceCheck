@@ -159,7 +159,6 @@ export default function Home() {
                   <span className="turn-icon"><Icon type="scales" /></span>
                   <span className="turn-label">THINKING</span>
                 </div>
-                <p>Challenger, Defender and Judge are thinking...</p>
               </article>
             )}
 
